@@ -13,3 +13,6 @@
 ^check$
 ^_config\.yml$
 ^_pkgdown\.yml$
+^\.ci-library$
+^_ci-check$
+^_site$

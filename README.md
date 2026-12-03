@@ -1,10 +1,9 @@
+[![Package CI](https://github.com/caravagnalab/VIBER/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/VIBER/actions/workflows/package-ci.yaml)
 
 # VIBER <img src='man/figures/logo.png' align="right" height="139" />
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/caravagnalab/VIBER/workflows/R-CMD-check/badge.svg)](https://github.com/caravagnalab/VIBER/actions)
-[![pkgdown](https://github.com/caravagnalab/VIBER/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/VIBER/actions/workflows/pkgdown.yaml)
 [![Lifecycle:
 maturing](https://img.shields.io/badge/lifecycle-stable-green.svg)](https://www.tidyverse.org/lifecycle/#stable)
 [![Citations](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.semanticscholar.org%2Fgraph%2Fv1%2Fpaper%2FDOI%3A10.1038%2Fs41588-020-0675-5%3Ffields%3DcitationCount&query=%24.citationCount&label=citations&color=blue)](https://www.semanticscholar.org/paper/4cc5bc3b10bec52ce5ebf8ee7f7bd75050296ba5)

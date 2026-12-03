@@ -23,3 +23,6 @@
 check/
 Rplots.pdf
 vignettes/*.html
+.ci-library/
+_ci-check/
+_site/

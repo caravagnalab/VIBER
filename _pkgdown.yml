@@ -1,28 +1,29 @@
 template:
   params:
     part_of: evoverse
-
-url: https://caravagnalab.github.io/VIBER
-
+  bootstrap: 5
+url: https://caravagnalab.github.io/VIBER/
 authors:
   Giulio Caravagna:
     href: https://www.caravagnalab.org/
-
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb
 reference:
 - title: Fitting functions
-  desc:  These functions are used to fit a variational Binomial mixture model and refine its clustering assignments.
+  desc: These functions are used to fit a variational Binomial mixture model and refine its clustering assignments.
   contents:
   - variational_fit
   - choose_clusters
   - rename_clusters
-
 - title: Annotation functions
-  desc:  These functions extract derived objects, like clone trees, from a VIBER fit.
+  desc: These functions extract derived objects, like clone trees, from a VIBER fit.
   contents:
   - get_clone_trees
-
 - title: Plotting functions
-  desc:  These functions can be used to plot data, fits and clusters from a VIBER object.
+  desc: These functions can be used to plot data, fits and clusters from a VIBER object.
   contents:
   - plot_1D
   - plot_2D
@@ -31,16 +32,62 @@ reference:
   - plot_latent_variables
   - plot_mixing_proportions
   - plot_peaks
-
 - title: S3 functions
-  desc:  The S3 class `vb_bmm` returned by `variational_fit` implements the following S3 methods.
+  desc: The S3 class `vb_bmm` returned by `variational_fit` implements the following S3 methods.
   contents:
   - plot.vb_bmm
   - print.vb_bmm
   - summary.vb_bmm
-
 - title: Datasets
-  desc:  Example datasets shipped with the package.
+  desc: Example datasets shipped with the package.
   contents:
   - mvbmm_example
   - fit_mvbmm_example
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/VIBER/issues)'
+      lab_status:
+        title: Development status
+        text: '[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+
+
+          [![pkgdown](https://github.com/caravagnalab/VIBER/actions/workflows/pkgdown.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/VIBER/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/VIBER/actions/workflows/R-CMD-check.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/VIBER/actions/workflows/R-CMD-check.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/VIBER.html
+    news:
+      text: Changelog
+      href: news/index.html
+    articles:
+      text: Articles
+      href: articles/index.html
