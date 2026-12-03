@@ -70,10 +70,10 @@ home:
         text: '[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 
 
-          [![pkgdown](https://github.com/caravagnalab/VIBER/actions/workflows/pkgdown.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/VIBER/actions/workflows/pkgdown.yaml)
+          [![pkgdown](https://img.shields.io/github/actions/workflow/status/caravagnalab/VIBER/package-ci.yaml?branch=master&label=pkgdown)](https://github.com/caravagnalab/VIBER/actions/workflows/package-ci.yaml)
 
 
-          [![R CMD check](https://github.com/caravagnalab/VIBER/actions/workflows/R-CMD-check.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/VIBER/actions/workflows/R-CMD-check.yaml)'
+          [![R CMD check](https://img.shields.io/github/actions/workflow/status/caravagnalab/VIBER/package-ci.yaml?branch=master&label=R%20CMD%20check)](https://github.com/caravagnalab/VIBER/actions/workflows/package-ci.yaml)'
 navbar:
   structure:
     left:
