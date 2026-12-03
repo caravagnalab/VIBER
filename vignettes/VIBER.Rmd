@@ -57,12 +57,14 @@ Concerning the variational optimization you can set the following
 
 The fitting engine makes use of the [easypar](https://github.com/caravagn/easypar) package to run in parallel the required number of fits. The default is multi-core implementation that uses 80% of the available cores; you can disable parallel runs and execute sequential turning off `easypar`, as explained in its [Wiki](https://github.com/caravagn/easypar).
 
-We run the fit with default parameters, the output model is print to screen.
+We run the fit with default model parameters. The vignette runs the fits sequentially so it can also be built before the package is installed.
 ```{r}
+old_options = options(easypar.parallel = FALSE)
 fit = variational_fit(
   mvbmm_example$successes,
   mvbmm_example$trials
 )
+options(old_options)
 ```
 
 ## Filtering output clusters
